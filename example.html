@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Dev Workshop Demo</title>
+    <link rel="stylesheet" href="examples.css">
+</head>
+<body>
+    <!-- HEADINGS -->
+    <header>
+        <h1>Welcome to Web Development Workshop</h1>
+        <h2>Subheading Example</h2>
+        <h3>Smaller Heading</h3>
+    </header>
+
+    <!-- PARAGRAPHS & FORMATTING -->
+    <section>
+        <p>This is a <b>bold</b>, <i>italic</i>, and <u>underlined</u> text.</p>
+        <p>Here’s a line break <br> and a horizontal rule:</p>
+        <hr>
+    </section>
+
+    <!-- LISTS -->
+    <section>
+        <h2>Lists</h2>
+        <ul>
+            <li>Apple</li>
+            <li>Banana</li>
+            <li>Orange</li>
+        </ul>
+        <ol>
+            <li>First</li>
+            <li>Second</li>
+            <li>Third</li>
+        </ol>
+    </section>
+
+    <!-- LINKS & IMAGES -->
+    <section>
+        <h2>Links & Media</h2>
+        <a href="https://www.google.com" target="_blank">Go to Google</a><br><br>
+        <img src="https://via.placeholder.com/150" alt="Sample Image"><br><br>
+        <video src="sample.mp4" controls width="250"></video><br><br>
+        <audio src="sample.mp3" controls></audio>
+    </section>
+
+    <!-- TABLE -->
+    <section>
+        <h2>Table Example</h2>
+        <table border="1">
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+            </tr>
+            <tr>
+                <td>Atreya</td>
+                <td>21</td>
+            </tr>
+            <tr>
+                <td>Student</td>
+                <td>20</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- FORM -->
+    <section>
+        <h2>Form Example</h2>
+        <form id="demoForm">
+            <label>Name: <input type="text" id="name"></label><br><br>
+            <label>Email: <input type="email"></label><br><br>
+            <label>Password: <input type="password"></label><br><br>
+            <label><input type="checkbox"> Subscribe to newsletter</label><br><br>
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label><br><br>
+            <select>
+                <option>Choose an option</option>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JS</option>
+            </select><br><br>
+            <textarea rows="3" cols="30" placeholder="Write something..."></textarea><br><br>
+            <button type="button" id="btnSubmit">Submit</button>
+        </form>
+    </section>
+
+    <!-- SEMANTIC TAGS -->
+    <section>
+        <h2>Semantic Tags</h2>
+        <article>
+            <h3>Article Title</h3>
+            <p>This is inside an article tag.</p>
+        </article>
+        <footer>
+            <p>© 2025 Web Dev Workshop</p>
+        </footer>
+    </section>
+
+    <!-- JS INTERACTION -->
+    <section>
+        <h2>JavaScript Demo</h2>
+        <button id="btnClick">Click Me</button>
+        <p id="outputText">Nothing clicked yet.</p>
+    </section>
+
+    <script src="examples.js"></script>
+</body>
+</html>

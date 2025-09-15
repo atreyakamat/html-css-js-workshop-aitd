@@ -1,0 +1,75 @@
+/* General Page Style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* Headings */
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+h2 {
+    color: darkred;
+}
+
+/* Paragraphs */
+p {
+    line-height: 1.6;
+}
+
+/* Links */
+a {
+    color: green;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Images */
+img {
+    border: 2px solid black;
+    border-radius: 8px;
+}
+
+/* Table */
+table {
+    border-collapse: collapse;
+    width: 50%;
+}
+th, td {
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #444;
+}
+th {
+    background-color: #ddd;
+}
+
+/* Form */
+form {
+    margin-top: 10px;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid #aaa;
+}
+input, select, textarea, button {
+    margin: 5px;
+    padding: 5px;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: darkblue;
+}
